@@ -6,9 +6,9 @@ The method implemented is to get a signal from an audio Jack and run it through 
 
 This four step process is described in the following pages:
 
-* The analog audio signal
-* The LM324 Amplifier
-* The construction of the Arduino program
+* [The analog audio signal](https://github.com/Jorghe/LCD-VU-meter/wiki/Audio-input)
+* [The LM324 Amplifier](https://github.com/Jorghe/LCD-VU-meter/wiki/Amplifier-LM324)
+* [The construction of the Arduino program](https://github.com/Jorghe/LCD-VU-meter/wiki/Arduino-connections)
 * The LCD output signal
 
 Every stage is studied carefully to enhace different methodologies, from analog input signals and the amplifier, to the Arduino functions to deliver the output to the LCD.
